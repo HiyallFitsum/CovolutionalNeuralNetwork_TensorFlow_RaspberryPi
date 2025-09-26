@@ -1,5 +1,5 @@
 import tensorflow as tf
-from tensflow.keras.datasets import cifar10
+from tensorflow.keras.datasets import cifar10
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
 from tensorflow.keras.models import Sequential
 from tensorflow.keras.models import Dense, Dropout, Activation, Flatten, Conv2D, MaxPooling2D
